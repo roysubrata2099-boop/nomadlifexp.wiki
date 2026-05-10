@@ -30,7 +30,7 @@ Building mental strength isn’t about grand gestures—it’s about small, cons
 💡 Motivation helps you start, but **daily consistency is what truly shapes your mindset**.
 
 For practical exercises, tips, and examples, read the full blog post here:  
-[Read the full blog →](https://www.nomadlifexp.com/mental-growth-blog-post)
+[Read the full blog →](https://www.nomadlifexp.com)
 
 [⬅ Back to Home](../Home)
 [⬅ Back to Home](../Home)
