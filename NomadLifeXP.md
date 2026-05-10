@@ -1,4 +1,13 @@
-# 🌍 Welcome to NomadLifeXP — Evolve in Motion
+[Home](Home) | [Write](Write) | [Preview](Preview)
+
+---
+
+# Evolve in Motion with NomadLifeXP 🌍
+
+Curious what daily growth really feels like?  
+Explore routines, mindset shifts, and real stories. Your journey starts here 👉
+
+---
 
 NomadLifeXP is a journey of growth:  
 🏃‍♂️ Physical | 💭 Mental | 🧘‍♀️ Spiritual  
