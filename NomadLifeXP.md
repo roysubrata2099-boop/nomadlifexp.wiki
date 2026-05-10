@@ -18,3 +18,8 @@ This wiki is your space for simple, real transformation through:
 - Growth through real-life experience  
 
 No perfection. No extremes. Just consistent progress.
+
+## Explore Subpages
+- [Physical Growth](Physical-Growth)
+- [Mental Growth](Mental-Growth)
+- [Spiritual & Lifestyle Growth](Spiritual-Growth)
