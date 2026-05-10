@@ -31,7 +31,7 @@ Spiritual growth is about small daily rituals that bring clarity, calm, and bala
 💡 Motivation can inspire you, but **consistency in practice creates true inner balance**.
 
 For full routines, stories, and tips, read the full blog post here:  
-[Read the full blog →](https://www.nomadlifexp.com/spiritual-growth-blog-post)
+[Read the full blog →](https://www.nomadlifexp.com)
 
 [⬅ Back to Home](../Home)
 [⬅ Back to Home](../Home)
